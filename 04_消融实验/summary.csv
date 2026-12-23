@@ -1,0 +1,5 @@
+task,treatment_reward,ablation_reward,treatment_cost,ablation_cost,treatment_steps,ablation_steps
+filter-js-from-html,0.0,0.0,0.066491,0.161468,25,67
+fix-git,1.0,0.0,0.004693,0.004236,10,11
+django-10097,0.0,0.0,0.010183,0.010204,16,16
+flipt,1.0,1.0,0.045369,0.032665,37,28

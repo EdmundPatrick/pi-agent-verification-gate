@@ -1,0 +1,11 @@
+benchmark,task,baseline_reward,treatment_reward,ablation_reward,baseline_cost,treatment_cost,ablation_cost,baseline_steps,treatment_steps,gate_calls,gate_blocked,failed_checks
+TB,filter-js-from-html,0.0,0.0,0.0,0.070486,0.066491,0.161468,24,25,3,0,
+TB,fix-git,1.0,1.0,0.0,0.004297,0.004693,0.004236,10,10,2,0,
+TB,write-compressor,1.0,1.0,,0.041213,0.028806,,9,14,2,0,
+SWE-V,django-10097,0.0,0.0,0.0,0.012291,0.010183,0.010204,24,16,2,0,
+SWE-V,sympy-11618,1.0,1.0,,0.017251,0.011466,,32,23,2,0,
+SWE-V,flask-5014,1.0,1.0,,0.020079,0.00592,,20,11,2,0,
+SWE-P,flipt,0.0,1.0,1.0,0.016771,0.045369,0.032665,19,37,4,0,
+SWE-P,nodebb,0.0,0.0,,0.038195,0.040769,,30,35,2,0,
+SWE-P,qutebrowser,1.0,1.0,,0.068199,0.075954,,49,47,2,0,
+SWE-P,ansible,1.0,1.0,,0.020187,0.021754,,20,23,2,0,
